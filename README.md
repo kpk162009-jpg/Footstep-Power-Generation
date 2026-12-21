@@ -1,5 +1,5 @@
 # Footstep Power Generation System (Arduino UNO)
-
+![Footstep Power Generator](project.jpg)
 An Arduino UNO project that harvests mechanical energy from footsteps using piezoelectric discs, counts steps, flashes an LED strip indicator, and displays real-time generated voltage on a 16x2 I2C LCD.
 
 ## Components Required
